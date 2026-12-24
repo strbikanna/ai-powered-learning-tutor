@@ -3,9 +3,9 @@
 An AI tutor that turns a learner's goal into a structured plan, teaches selected
 topics, generates practice, and evaluates answers to uncover knowledge gaps.
 
-> **Project status:** This repository currently contains the project documentation
-> and local-service setup only. The application described below is the intended
-> architecture; its backend and frontend have not been implemented yet.
+> **Project status:** The repository contains the documented application
+> structure and local-service setup. Tutor behavior, API contracts, and user
+> interface features have not been implemented yet.
 
 ## Intended learner experience
 
@@ -49,13 +49,13 @@ PostgreSQL is available on `localhost:5432` and Ollama on
 `http://localhost:11434`. The example database credentials are for local
 development only. Do not reuse them outside your machine.
 
-Configuration and the eventual application setup are described in
-[the development guide](docs/development.md). No application install, run, or
-test command is available yet because the frontend and backend are not present.
+Configuration and current scaffold status are described in
+[the development guide](docs/development.md). Application install, run, and
+test commands are not available yet because package manifests and application
+behavior have not been added.
 
 ## Project guidance
 
 - [Architecture](docs/architecture.md)
 - [Development setup](docs/development.md)
 - [Repository instructions for Copilot](.github/copilot-instructions.md)
-- [Tutor workflow skill](.github/skills/tutor-workflow/SKILL.md)

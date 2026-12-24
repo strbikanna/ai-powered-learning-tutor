@@ -1,7 +1,7 @@
 # Architecture
 
-This document describes the target design. It is a guide for implementation,
-not a claim that the application components already exist.
+This document describes the target design and scaffold. Module files are
+placeholders; application behavior and API contracts have not been implemented.
 
 ## Repository layout
 
@@ -26,6 +26,11 @@ backend/
 frontend/                    # React and TypeScript application
 docs/                        # Architecture and development documentation
 ```
+
+The `backend/app` package and its tutor module files, `backend/tests`, and the
+`frontend/src` directory are present as scaffolding. Package manifests and
+working application code are intentionally not included until their contracts
+and setup are defined.
 
 ## Responsibility boundaries
 

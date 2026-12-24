@@ -7,9 +7,10 @@
 - Ollama and a locally available model, either through the Compose service or
   an existing Ollama instance
 
-The application code and its package manifests have not been added yet. This
-guide currently sets up only PostgreSQL and Ollama; it does not claim that the
-API or frontend can be launched.
+Backend and frontend source directories are scaffolded, but application
+behavior and package manifests have not been added yet. This guide currently
+sets up only PostgreSQL and Ollama; it does not claim that the API or frontend
+can be launched.
 
 ## Start local services
 
@@ -49,8 +50,8 @@ as well as stop the services, run `docker compose down -v`; this is destructive.
 ## Application checks
 
 Backend, frontend, migration, and test commands will be documented here when
-their source code and package manifests are introduced. The intended backend
-test framework is Pytest.
+their package manifests and application code are introduced. The intended
+backend test framework is Pytest.
 
 ## Langfuse
 
